@@ -1,6 +1,6 @@
 # Focus Log
 
-A Pomodoro and deep-work tracker that saves every session, so your day, your week and your streak are numbers you can check. It installs like an app, syncs between phone and PC, and keeps working offline.
+A Pomodoro and deep-work tracker that saves every session, so your day, your week and your streak are numbers you can check. It installs like an app, syncs between phone and PC, and holds on to your sessions if the connection drops.
 
 **[Try the live demo](https://sushant-ships.github.io/focus-log/?demo=1)** (no account needed, sample data, nothing saved)
 
@@ -26,6 +26,7 @@ Keyboard shortcuts: `Space` starts or pauses, `F` toggles focus mode, `Esc` leav
 - **Frontend:** plain HTML, CSS and JavaScript. No framework and no build step, so the whole app is a handful of files.
 - **Backend:** Supabase (Postgres, email and password auth, row level security).
 - **Hosting:** GitHub Pages.
+- **How it was built:** with AI coding tools (Claude Code).
 - **Installable app:** a web app manifest and a service worker make it a PWA on Android, iPhone, Windows and Mac.
 
 ## How sync works
@@ -71,6 +72,8 @@ To try it locally, serve the folder with any static server, for example `python3
 
 ## Roadmap
 
+- Stay usable when a sign-in expires while you are offline (right now you have to reconnect and sign in again)
+- Keep unsent sessions safe when you sign out
 - Open sign-ups with a short first-run setup
 - Qur'an reading goals alongside focus goals, for Muslim students
 - Android app on Google Play
